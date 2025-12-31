@@ -1,0 +1,19 @@
+{
+  "version": 4,
+  "configurations": [
+    {
+      "name": "macOS-cc65",
+      "intelliSenseMode": "macos-clang-arm64",
+      "compilerPath": "/usr/bin/clang",
+      "cStandard": "c89",
+      "includePath": [
+        "${workspaceFolder}/**",
+        "/opt/homebrew/opt/cc65/share/cc65/include"
+      ],
+      "defines": [
+        "__CC65__",
+        "__C64__"
+      ]
+    }
+  ]
+}

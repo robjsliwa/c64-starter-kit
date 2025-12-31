@@ -1,0 +1,59 @@
+# --- Build outputs ---
+build/
+dist/
+out/
+*.prg
+*.d64
+*.d71
+*.d81
+*.t64
+*.tap
+*.crt
+*.g64
+
+# cc65 / ld65 outputs
+*.o
+*.obj
+*.map
+*.dbg
+*.lbl
+*.lab
+*.sym
+*.tab
+*.lst
+
+# Optional asset conversion outputs (common)
+*.bin
+*.raw
+
+# --- VICE runtime / state ---
+# (VICE can create these depending on settings and what you mount)
+*.vsf
+*.vkm
+*.vsc
+*.vss
+*.nvram
+*.log
+
+# --- macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Trashes
+.Spotlight-V100
+.fseventsd
+
+# --- VS Code ---
+.vscode/*
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/c_cpp_properties.json
+!.vscode/extensions.json
+
+# --- Misc ---
+*.tmp
+*.swp
+*.swo
+*~
